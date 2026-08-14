@@ -298,3 +298,11 @@
 #     print("Valid password")
 # else:
 #     print("Invalid password")
+
+from math import pi, pow
+def area_restangle(a, b):
+    return a * b
+def area_triangle(a, b):
+    return 0,5 * a * b
+def area_circle(r):
+    return pi * pow(r, 2)
